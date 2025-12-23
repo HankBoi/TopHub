@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TopHub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <div id="category-sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <h3>Kateqoriyalar</h3>
+            <i class="fas fa-times" id="close-sidebar"></i>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="#"><i class="fas fa-laptop"></i> Noutbuklar</a></li>
+            <li><a href="#"><i class="fas fa-mobile-alt"></i> Telefonlar</a></li>
+            <li><a href="#"><i class="fas fa-tshirt"></i> Kişi Geyimləri</a></li>
+            <li><a href="#"><i class="fas fa-female"></i> Qadın Geyimləri</a></li>
+            <li><a href="#"><i class="fas fa-headphones"></i> Aksesuarlar</a></li>
+            <li><a href="#"><i class="fas fa-tv"></i> Məişət Texnikası</a></li>
+            <li><a href="#"><i class="fas fa-gamepad"></i> Oyun Konsolları</a></li>
+            <li><a href="#"><i class="fas fa-clock"></i> Saatlar</a></li>
+            <li><a href="#"><i class="fas fa-shoe-prints"></i> Ayaqqabılar</a></li>
+            <li><a href="#"><i class="fas fa-camera"></i> Foto-Video</a></li>
+        </ul>
+    </div>
+    <div id="sidebar-overlay"></div>
+
+    <header class="header">
+
+        <a href="#" class="logo">TopHub</a>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a class="active" href="#" id="category-link">Kateqoria</a>
+            <a href="#about">Haqqında</a>
+            <a href="#review">Rəylər</a>
+        </nav>
+
+        <div class="icons">
+            <i class="fas fa-bars" id="menu-bars"></i>
+            <i class="fas fa-search" id="search-icon"></i>
+            <a class="fas fa-heart"></a>
+            <a class="fas fa-shopping-cart"></a>
+        </div>
+        <div>
+            <a href="#" class="btn-login">Daxil ol/Qeydiyyat</a>
+        </div>
+
+    </header>
+
+    <form id="search-form">
+        <input type="search" placeholder="Search Here" name="" id="search-box">
+        <label for="search-box" class="fas fa-search"></label>
+        <i class="fas fa-times" id="close"></i>
+    </form>
+
+
+
+
+    <section class="home" id="home">
+        <div class="swiper home-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide slide">
+                    <div class="content">
+                        <span>Ən çox satan</span>
+                        <h3>39.99azn</h3>
+                        <p>Qat-qat geyinməyi sevənlər üçün ideal seçim! Bu kombinasiya sizi soyuqdan qorumaqla yanaşı, şəhər üslubuna tam uyğun gələn modern və dinamik bir görünüş yaradır.</p>
+                        <a href="#" class="btn">Səbətə əlavə et</a>
+                    </div>
+                    <div class="image">
+                        <img src="WebImages/encoxsatan1-removebg-preview.png" alt="">
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="content">
+                        <span>Ən çox satan</span>
+                        <h3>24.99azn</h3>
+                        <p>Yenilikçi printləri və rahat kəsimi ilə seçilən bu oversize t-shirt, gündəlik tərzinizə həm rəng, həm də müasir hava qatacaq. 100% pambıq tərkibi sayəsində gün boyu sərinlik bəxş edir.</p>
+                        <a href="#" class="btn">Səbətə əlavə et</a>
+                    </div>
+                    <div class="image">
+                        <img src="WebImages/encoxsatilanx.png" alt="">
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="content">
+                        <span>Ən çox satan</span>
+                        <h3>19.99azn</h3>
+                        <p>Payız mövsümünün vazkeçilməzi: Yumşaq teksturalı zamşa pencək. Həm gündəlik, həm də klassik kombinləriniz üçün ideal seçimdir. Keyfiyyətli kəsimi və rahatlığı ilə hər zaman şık görünün.</p>
+                        <a href="#" class="btn">Səbətə əlavə et</a>
+                    </div>
+                    <div class="image">
+                        <img src="WebImages/encoxsatan3-removebg-preview.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <section class="dishes" id="dishes">
+
+        <h3 class="sub-heading"> Notbuklar </h3>
+        <h1 class="heading"> Günün təklifləri </h1>
+
+        <div class="box-container">
+
+            <div class="box">
+                <a href="#" class="fas fa-heart"></a>
+                <a href="#" class="fas fa-eye"></a>
+                <img src="WebImages/comp1-removebg-preview.png" alt="">
+                <h3>ASUS Vivobook 15</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span>1 200 AZN</span>
+                <a href="#" class="btn">Səbətə əlavə et</a>
+            </div>
+
+            <div class="box">
+                <a href="#" class="fas fa-heart"></a>
+                <a href="#" class="fas fa-eye"></a>
+                <img src="WebImages/comp2-removebg-preview.png" alt="">
+                <h3>ASUS Vivobook Go 15 OLED</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span>1 400 AZN</span>
+                <a href="#" class="btn">Səbətə əlavə et</a>
+            </div>
+
+            <div class="box">
+                <a href="#" class="fas fa-heart"></a>
+                <a href="#" class="fas fa-eye"></a>
+                <img src="WebImages/comp3-removebg-preview.png" alt="">
+                <h3>Lenovo IdeaPad Slim 3</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span>1 100 AZN</span>
+                <a href="#" class="btn">Səbətə əlavə et</a>
+            </div>
+
+            <div class="box">
+                <a href="#" class="fas fa-heart"></a>
+                <a href="#" class="fas fa-eye"></a>
+                <img src="WebImages/comp4-removebg-preview.png" alt="">
+                <h3>HP Laptop 15</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span>1 150 AZN</span>
+                <a href="#" class="btn">Səbətə əlavə et</a>
+            </div>
+
+            <div class="box">
+                <a href="#" class="fas fa-heart"></a>
+                <a href="#" class="fas fa-eye"></a>
+                <img src="WebImages/comp5-removebg-preview.png" alt="">
+                <h3>Lenovo LOQ</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span>2 800 AZN</span>
+                <a href="#" class="btn">Səbətə əlavə et</a>
+            </div>
+
+            <div class="box">
+                <a href="#" class="fas fa-heart"></a>
+                <a href="#" class="fas fa-eye"></a>
+                <img src="WebImages/comp6-removebg-preview.png" alt="">
+                <h3>MSI Katana 15</h3>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span>3 100 AZN</span>
+                <a href="#" class="btn">Səbətə əlavə et</a>
+            </div>
+
+
+
+        </div>
+
+
+    </section>
+
+    <section class="review" id="review">
+
+        <h3 class="sub-heading">İstifadəçi rəyləri</h3>
+        <h1 class="heading">Son satışlardan gələn rəylər</h1>
+
+        <div class="swiper review-slider">
+
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide slide">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="WebImages/manface1.png" alt="">
+                        <div class="user-info">
+                            <h3>Həmzə</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Çox rahat və yumşaq materialı var. Gündəlik istifadə üçün ideal seçimdir. Qiymətinə görə çox keyfiyyətli məhsuldur, razı qaldım.</p>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="WebImages/womanface1.png" alt="">
+                        <div class="user-info">
+                            <h3>Könül</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Materialı çox yumşaqdır və dərini qıcıqlandırmır, yuyulduqdan sonra da formasını itirmədi. Qiymət və keyfiyyət nisbəti mükəmməldir, çox bəyəndim.</p>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="WebImages/manface2.png" alt="">
+                        <div class="user-info">
+                            <h3>Kənan</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Ölçüsü tam bədənimə uyğun gəldi, kəsimi çox səliqəlidir. Bu qiymətə belə yüksək keyfiyyətdə məhsul tapmaq çətindir, çatdırılma da çox sürətli oldu.</p>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="WebImages/womanface2.png" alt="">
+                        <div class="user-info">
+                            <h3>Afaq</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Məhsulun parçası həqiqətən çox keyfiyyətlidir, rəngi isə şəkildə göründüyündən daha canlıdır. Həm idman, həm də gündəlik geyim üçün çox rahatdır, hər kəsə tövsiyə edirəm.</p>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <section class="footer">
+
+        <div class="box-container">
+
+            <div class="box">
+                <h3>Filiallar</h3>
+                <a href="#">Bakı</a>
+                <a href="#">Sumqayıt</a>
+                <a href="#">Gəncə</a>
+                <a href="#">Zaqatala</a>
+                <a href="#">Şamaxı</a>
+                <a href="#">Saudi Arabia</a>
+            </div>
+
+            <div class="box">
+                <h3>Xüsusi linklər</h3>
+                <a href="#home">Home</a>
+                <a href="#dishes">Elektronika</a>
+                <a href="#about">haqqında</a>
+                <a href="#menu">Tekstil</a>
+                <a href="#review">rəylər</a>
+                <a href="#order">Sifariş</a>
+            </div>
+
+            <div class="box">
+                <h3>Əlaqə</h3>
+                <a href="#">+994 055 819 62 09 | 077 804 76 00</a>
+                <a href="#">aslanquliyev097@gmail.com</a>
+                <a href="#">Bakı, Azerbaycan, Maştağa</a>
+            </div>
+
+            <div class="box">
+                <h3>Bizi izləyin</h3>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+                <a href="#">Linkedin</a>
+            </div>
+
+        </div>
+
+        <div class="credit"> Copyright @ 2025 by <span> Development By Leo</span> | All Rights Reserved</div>
+
+    </section>
+
+    <div class="loader-container">
+        <img src="images/loader.gif" alt="">
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
